@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W20T28-H02/specious-marshmellow/blob/master/design/resources/Marshmellow_logo-04.png =250x)
+<img src="https://github.com/CMPUT301W20T28-H02/specious-marshmellow/blob/master/design/resources/Marshmellow_logo-04.png" alt="drawing" width="200"/>
